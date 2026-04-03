@@ -1,2 +1,2 @@
-# Telegram-Ads
-Telegram Ads Bot
+# Telegram-Ads-bot
+Ads bot
